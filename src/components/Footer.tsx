@@ -3,6 +3,7 @@ import { siteConfig, contactData } from "@/data/site";
 
 export default function Footer() {
   const year = new Date().getFullYear();
+  const hasEmail = contactData.email.trim().length > 0;
   const hasLinkedin = contactData.linkedin.trim().length > 0;
   const hasGithub = contactData.github.trim().length > 0;
 
@@ -26,7 +27,15 @@ export default function Footer() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-6">
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+          {hasEmail ? (
+            <a
+              href={`mailto:${contactData.email}`}
+              className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+            >
+              {contactData.email}
+            </a>
+          ) : null}
           {hasLinkedin ? (
             <a
               href={contactData.linkedin}

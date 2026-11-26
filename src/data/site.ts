@@ -75,7 +75,7 @@ export const siteConfig = {
  */
 export const contactData = {
   /** Paste Austin's email address here, e.g. "austin@example.com" */
-  email: "",
+  email: "akhigbeaustin@yahoo.com",
 
   /** Paste Austin's LinkedIn profile URL here, e.g. "https://linkedin.com/in/..." */
   linkedin: "",
